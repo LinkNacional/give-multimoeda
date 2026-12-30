@@ -121,7 +121,7 @@ final class GiveMultiCurrencyAdmin
                     $new_setting[] = array(
                         'name' => __('Enabled Currencies', 'lknaci-multi-currency-for-givewp'),
                         'id' => 'multi_currency_active_currency',
-                        'desc' => __('Select the currencies your form will accept', 'lknaci-multi-currency-for-givewp') . '<br><a href="https://www.linknacional.com.br/wordpress/givewp/multimoeda/#nova-moeda" target="_blank">' . __('Add new currency', 'lknaci-multi-currency-for-givewp') . '</a>',
+                        'desc' => __('Select the currencies your form will accept', 'lknaci-multi-currency-for-givewp') . '<br><a href="https://www.linknacional.com/wordpress/givewp/multimoeda/#nova-moeda" target="_blank">' . __('Add new currency', 'lknaci-multi-currency-for-givewp') . '</a>',
                         'type' => 'multicheck',
                         'default' => 1,
                         'options' => array(

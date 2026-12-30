@@ -24,7 +24,7 @@
 
 ## 📥 Como instalar?
 
-1. Acesse o painel de administração do [WordPress](https://www.linknacional.com.br/wordpress/) e vá para **Plugins > Adicionar Novo**.
+1. Acesse o painel de administração do [WordPress](https://www.linknacional.com/wordpress/) e vá para **Plugins > Adicionar Novo**.
 2. Pesquise por "LinkNacional Multi Currency for GiveWP".
 3. Encontre o plugin, clique em **Instalar Agora** e depois em **Ativar**.
 4. **Pronto!** O plugin funciona automaticamente.

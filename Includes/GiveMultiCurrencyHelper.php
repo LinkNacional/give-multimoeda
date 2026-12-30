@@ -83,8 +83,8 @@ final class GiveMultiCurrencyHelper {
                 'name' => __('Multi Currency', 'lknaci-multi-currency-for-givewp'),
                 'version' => GIVE_MULTI_CURRENCY_VERSION,
                 'settings_url' => admin_url('edit.php?post_type=give_forms&page=give-settings&tab=general&section=currency-settings'),
-                'documentation_url' => 'https://www.linknacional.com.br/wordpress/givewp/',
-                'support_url' => 'https://www.linknacional.com.br/suporte/',
+                'documentation_url' => 'https://www.linknacional.com/wordpress/givewp/',
+                'support_url' => 'https://www.linknacional.com/suporte/',
                 'testing' => false, // Never leave true.
             );
 

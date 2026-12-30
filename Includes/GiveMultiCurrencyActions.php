@@ -318,7 +318,7 @@ final class GiveMultiCurrencyActions
 <?php wp_nonce_field('lkn-multi-currency-for-give-nonce', 'lkn-give-multi-nonce'); ?>
 <a
     id="link-multi-currency"
-    href="https://www.linknacional.com.br/wordpress/givewp/multimoeda"
+    href="https://www.linknacional.com/wordpress/givewp/multimoeda"
     target="_blank"
     rel="nofollow"
 >Plugin Multi Moeda</a>

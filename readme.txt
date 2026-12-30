@@ -1,6 +1,6 @@
 === LinkNacional Multi Currency for GiveWP ===
 Contributors: linknacional, MarcosAlexandre
-Donate link: https://www.linknacional.com.br/wordpress/plugins/
+Donate link: https://www.linknacional.com/wordpress/plugins/
 Tags: givewp, donations, multi-currency, currency converter, international payments
 Requires at least: 5.0
 Tested up to: 7.1
@@ -58,13 +58,13 @@ Transform your GiveWP donation forms with seamless multi-currency support and re
 * **Smart Fallback**: Offline rates ensure continuous operation
 * **Performance Optimized**: Efficient currency switching and calculation
 * **Security First**: Secure API calls and data handling
-* **[WordPress](https://www.linknacional.com.br/wordpress/) Standards**: Follows all [WordPress](https://www.linknacional.com.br/wordpress/) coding and security standards
+* **[WordPress](https://www.linknacional.com/wordpress/) Standards**: Follows all [WordPress](https://www.linknacional.com/wordpress/) coding and security standards
 
 **Note**: This plugin requires GiveWP and is optimized for Brazilian Real (BRL) as the base processing currency.
 
 == Installation ==
 
-### 1. Using [WordPress](https://www.linknacional.com.br/wordpress/) Admin Dashboard (Recommended)
+### 1. Using [WordPress](https://www.linknacional.com/wordpress/) Admin Dashboard (Recommended)
 1. Navigate to **Plugins → Add New**
 2. Click **Upload Plugin** and select the plugin ZIP file
 3. Click **Install Now** and then **Activate**
@@ -118,7 +118,7 @@ This plugin connects to external services to obtain real-time exchange rates for
 * **When data is sent**: Only when the primary Link Nacional API fails to provide exchange rates or returns an error
 
 **Important Notes**: 
-- Exchange rates are cached for 1 hour in [WordPress](https://www.linknacional.com.br/wordpress/) to improve performance and reduce external service requests
+- Exchange rates are cached for 1 hour in [WordPress](https://www.linknacional.com/wordpress/) to improve performance and reduce external service requests
 - No personal or sensitive data is transmitted to these services, only currency codes
 - These external connections are essential for the plugin's core functionality of multi-currency support
 - If both services are unavailable, the plugin falls back to cached rates stored locally
@@ -165,7 +165,7 @@ Yes, the plugin works seamlessly with GiveWP's recurring donation features.
 The plugin displays current market exchange rates. Payment processor fees are handled according to your gateway's standard policies.
 
 = Is technical support available? =
-Yes! Visit our [support page](https://www.linknacional.com.br/suporte/) or create a ticket for assistance.
+Yes! Visit our [support page](https://www.linknacional.com/suporte/) or create a ticket for assistance.
 
 == Screenshots ==
 
@@ -254,15 +254,15 @@ Major update with GiveWP 3.0 support. Please test in staging environment before 
 
 For technical support, feature requests, or bug reports:
 
-* **Support Portal**: [Link Nacional Support](https://www.linknacional.com.br/suporte/)
-* **Documentation**: [Plugin Documentation](https://www.linknacional.com.br/wordpress/givewp/multimoeda/)
+* **Support Portal**: [Link Nacional Support](https://www.linknacional.com/suporte/)
+* **Documentation**: [Plugin Documentation](https://www.linknacional.com/wordpress/givewp/multimoeda/)
 * **GitHub**: Report issues on our [GitHub repository](https://github.com/LinkNacional/multi-currency-for-give)
 
-**Professional [WordPress](https://www.linknacional.com.br/wordpress/) Development**: Need custom modifications or have a special project? [Contact our development team](https://www.linknacional.com.br/wordpress/)
+**Professional [WordPress](https://www.linknacional.com/wordpress/) Development**: Need custom modifications or have a special project? [Contact our development team](https://www.linknacional.com/wordpress/)
 
 == Recommended Plugins ==
 
-* **[GiveWP](https://wordpress.org/plugins/give/)** - The #1 donation plugin for [WordPress](https://www.linknacional.com.br/wordpress/) (Required)
+* **[GiveWP](https://wordpress.org/plugins/give/)** - The #1 donation plugin for [WordPress](https://www.linknacional.com/wordpress/) (Required)
 * **[Give - Recurring Donations](https://givewp.com/addons/recurring-donations/)** - Accept recurring donations
 * **[Give - Fee Recovery](https://givewp.com/addons/fee-recovery/)** - Let donors cover transaction fees
 * **[Give - Form Field Manager](https://givewp.com/addons/form-field-manager/)** - Customize donation forms

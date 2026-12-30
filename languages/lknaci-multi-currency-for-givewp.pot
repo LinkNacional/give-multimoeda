@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: lknaci-multi-currency-for-givewp.php
-msgid "https://www.linknacional.com.br/wordpress/givewp/multimoeda/"
+msgid "https://www.linknacional.com/wordpress/givewp/multimoeda/"
 msgstr ""
 
 #. Description of the plugin
@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: lknaci-multi-currency-for-givewp.php
-msgid "https://www.linknacional.com.br"
+msgid "https://www.linknacional.com"
 msgstr ""
 
 #: Admin/GiveMultiCurrencyAdmin.php:44

@@ -5,7 +5,7 @@ namespace Lkn\GiveMultimoedas\Includes;
 /**
  * Register all actions and filters for the plugin
  *
- * @link       https://www.linknacional.com.br/
+ * @link       https://www.linknacional.com/
  * @since      1.0.0
  *
  * @package    Give_Cielo_Qr_Code
